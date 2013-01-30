@@ -1,4 +1,4 @@
-* English: _intentional programming_ ([Wikipedia](http://en.wikipedia.org/wiki/intentional programming)
-* German: _intentionale Programmierung_ ([Wikipedia](http://de.wikipedia.org/wiki/intentionale Programmierung)
-* Russian: _ментальное программирование_ ([Source](http://www.piter.com/attachment.php?barcode=978546900118&at=cont&n=0)
+* English: _intentional programming_ ([Wikipedia](http://en.wikipedia.org/wiki/Intentional programming))
+* German: _intentionale Programmierung_ ([Wikipedia](http://de.wikipedia.org/wiki/Intentionale Programmierung))
+* Russian: _ментальное программирование_ ([Source](http://www.piter.com/attachment.php?barcode=978546900118&at=cont&n=0))
 

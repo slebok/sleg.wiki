@@ -1,3 +1,3 @@
-* English: _multi-paradigm programming_
-* Russian: _мультипарадигмальное программирование_ ([Wikipedia](http://ru.wikipedia.org/wiki/мультипарадигмальное программирование)
+* English: _multi-paradigm programming_ ([Wikipedia](http://en.wikipedia.org/wiki/Programming paradigm#Multi-paradigm_programming_language))
+* Russian: _мультипарадигмальное программирование_ ([Wikipedia](http://ru.wikipedia.org/wiki/Мультипарадигмальное программирование))
 

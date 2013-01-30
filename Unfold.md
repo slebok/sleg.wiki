@@ -1,3 +1,4 @@
-* English: _unfold_ ([Wikipedia](http://en.wikipedia.org/wiki/Anamorphism)
+* English: _unfold_ ([Wikipedia](http://en.wikipedia.org/wiki/Anamorphism))
+* Dutch: _anamorfisme_ ([Wikipedia](http://nl.wikipedia.org/wiki/Anamorfisme))
 * Russian: _развёртка/анаморфизм_
 
