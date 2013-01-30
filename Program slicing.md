@@ -1,0 +1,3 @@
+* English: _program slicing_ ([Wikipedia](http://en.wikipedia.org/wiki/program slicing)
+* Russian: _программное сечение_
+
