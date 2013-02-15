@@ -34,6 +34,7 @@
 * [[Definite clause grammar]]
 * [[Design by committee]]
 * [[Designate]]
+* [[Deterministic context-free grammar]]
 * [[Detour]]
 * [[Deyaccify]]
 * [[Diamond inheritance]]
