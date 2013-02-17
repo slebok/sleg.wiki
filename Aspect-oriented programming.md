@@ -1,4 +1,4 @@
-* Abbreviated as: _AOP_
+* Short: _AOP_
 * English: _aspect-oriented programming_ ([Wikipedia](http://en.wikipedia.org/wiki/Aspect-oriented programming))
 * Russian: _аспектно-ориентированное программирование_ ([Wikipedia](http://ru.wikipedia.org/wiki/Аспектно-ориентированное программирование))
 * German: _aspektorientierte Programmierung_ ([Wikipedia](http://de.wikipedia.org/wiki/Aspektorientierte Programmierung))
