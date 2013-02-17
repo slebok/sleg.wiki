@@ -1,3 +1,3 @@
 * English: _detour_
-* Russian: _обход?_
+* Russian: _обход_
 

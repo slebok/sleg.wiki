@@ -1,3 +1,3 @@
 * English: _appear_
-* Russian: _возникновение?_
+* Russian: _возникновение_
 
