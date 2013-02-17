@@ -7,4 +7,4 @@
 * Wikipedia: http://nl.wikipedia.org/wiki/Anamorfisme
 
 ## Russian
-* _развёртка_, _анаморфизм_
+* _развёртка_; _анаморфизм_

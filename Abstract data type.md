@@ -13,4 +13,5 @@
 
 ## Russian
 * _абстрактный тип данных_
+* Short: _АТД_
 * Wikipedia: http://ru.wikipedia.org/wiki/Абстрактный_тип_данных

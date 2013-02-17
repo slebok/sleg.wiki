@@ -13,4 +13,5 @@
 
 ## Russian
 * _форма Бэкуса — Наура_
+* Short: _БНФ_
 * Wikipedia: http://ru.wikipedia.org/wiki/Форма_Бэкуса_—_Наура

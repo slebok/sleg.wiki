@@ -9,4 +9,5 @@
 
 ## Russian
 * _абстрактное синтаксическое дерево_
+* Short: _АСД_
 * Wikipedia: http://ru.wikipedia.org/wiki/Абстрактное_синтаксическое_дерево
