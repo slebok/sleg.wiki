@@ -1,3 +1,5 @@
-* English: _eliminate_
-* Russian: _уничтожение_
+## English
+* _eliminate_
 
+## Russian
+* _уничтожение_

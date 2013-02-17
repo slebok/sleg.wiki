@@ -1,3 +1,5 @@
-* English: _abstractize_
-* Russian: _абстрактизация_
+## English
+* _abstractize_
 
+## Russian
+* _абстрактизация_

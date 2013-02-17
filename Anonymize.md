@@ -1,3 +1,5 @@
-* English: _anonymize_
-* Russian: _анонимизация_
+## English
+* _anonymize_
 
+## Russian
+* _анонимизация_

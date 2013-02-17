@@ -1,4 +1,8 @@
-* English: _traversal_
-* Russian: _обход_
-* German: _Traversierung_
+## English
+* _traversal_
 
+## German
+* _Traversierung_
+
+## Russian
+* _обход_

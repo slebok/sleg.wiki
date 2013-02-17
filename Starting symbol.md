@@ -1,3 +1,5 @@
-* English: _starting symbol_
-* Russian: _стартовый символ_
+## English
+* _starting symbol_
 
+## Russian
+* _стартовый символ_

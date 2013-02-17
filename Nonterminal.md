@@ -1,3 +1,5 @@
-* English: _nonterminal_
-* Russian: _нетерминал_
+## English
+* _nonterminal_
 
+## Russian
+* _нетерминал_

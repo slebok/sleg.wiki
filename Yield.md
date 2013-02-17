@@ -1,3 +1,5 @@
-* English: _yield_
-* Russian: _крона_
+## English
+* _yield_
 
+## Russian
+* _крона_

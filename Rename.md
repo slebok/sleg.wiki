@@ -1,3 +1,5 @@
-* English: _rename_
-* Russian: _переименование_
+## English
+* _rename_
 
+## Russian
+* _переименование_

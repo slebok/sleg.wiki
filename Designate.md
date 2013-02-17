@@ -1,3 +1,5 @@
-* English: _designate_
-* Russian: _именование_
+## English
+* _designate_
 
+## Russian
+* _именование_

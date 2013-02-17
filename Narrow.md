@@ -1,3 +1,5 @@
-* English: _narrow_
-* Russian: _сужение_
+## English
+* _narrow_
 
+## Russian
+* _сужение_

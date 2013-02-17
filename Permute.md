@@ -1,3 +1,5 @@
-* English: _permute_
-* Russian: _перестановка_
+## English
+* _permute_
 
+## Russian
+* _перестановка_

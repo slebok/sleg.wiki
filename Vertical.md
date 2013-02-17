@@ -1,3 +1,5 @@
-* English: _vertical_
-* Russian: _вертикализация_
+## English
+* _vertical_
 
+## Russian
+* _вертикализация_

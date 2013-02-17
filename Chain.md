@@ -1,3 +1,5 @@
-* English: _chain_
-* Russian: _сцепление_
+## English
+* _chain_
 
+## Russian
+* _сцепление_

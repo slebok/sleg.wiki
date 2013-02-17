@@ -1,3 +1,5 @@
-* English: _define_
-* Russian: _определение_
+## English
+* _define_
 
+## Russian
+* _определение_

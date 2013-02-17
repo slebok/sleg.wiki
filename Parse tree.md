@@ -1,4 +1,8 @@
-* English: _parse tree_
-* Russian: _дерево разбора_
-* Dutch: _parseboom_
+## English
+* _parse tree_
 
+## Dutch
+* _parseboom_
+
+## Russian
+* _дерево разбора_

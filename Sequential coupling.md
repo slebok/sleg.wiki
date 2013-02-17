@@ -1,2 +1,3 @@
-* English: _sequential coupling_ ([Wikipedia](http://en.wikipedia.org/wiki/Sequential coupling))
-
+## English
+* _sequential coupling_
+* Wikipedia: http://en.wikipedia.org/wiki/Sequential_coupling

@@ -1,3 +1,5 @@
-* English: _distribute_
-* Russian: _разложение_
+## English
+* _distribute_
 
+## Russian
+* _разложение_

@@ -1,3 +1,5 @@
-* English: _concretize_
-* Russian: _конкретизация_
+## English
+* _concretize_
 
+## Russian
+* _конкретизация_

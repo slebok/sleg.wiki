@@ -1,3 +1,5 @@
-* English: _horizontal_
-* Russian: _горизонтализация_
+## English
+* _horizontal_
 
+## Russian
+* _горизонтализация_

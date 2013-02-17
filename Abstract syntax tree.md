@@ -1,5 +1,12 @@
+## English
+* _abstract syntax tree_
 * Short: _AST_
-* English: _abstract syntax tree_ ([Wikipedia](http://en.wikipedia.org/wiki/Abstract syntax tree))
-* German: _abstrakter Syntaxbaum_ ([Wikipedia](http://de.wikipedia.org/wiki/Abstrakter Syntaxbaum))
-* Russian: _абстрактное синтаксическое дерево_ ([Wikipedia](http://ru.wikipedia.org/wiki/Абстрактное синтаксическое дерево))
+* Wikipedia: http://en.wikipedia.org/wiki/Abstract_syntax_tree
 
+## German
+* _abstrakter Syntaxbaum_
+* Wikipedia: http://de.wikipedia.org/wiki/Abstrakter_Syntaxbaum
+
+## Russian
+* _абстрактное синтаксическое дерево_
+* Wikipedia: http://ru.wikipedia.org/wiki/Абстрактное_синтаксическое_дерево

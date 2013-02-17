@@ -1,3 +1,5 @@
-* English: _abridge_
-* Russian: _сокращение_
+## English
+* _abridge_
 
+## Russian
+* _сокращение_

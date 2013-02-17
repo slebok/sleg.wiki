@@ -1,3 +1,5 @@
-* English: _inline_
-* Russian: _раскрытие_
+## English
+* _inline_
 
+## Russian
+* _раскрытие_

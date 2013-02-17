@@ -1,2 +1,3 @@
-* English: _shotgun debugging_ ([Wikipedia](http://en.wikipedia.org/wiki/Shotgun debugging))
-
+## English
+* _shotgun debugging_
+* Wikipedia: http://en.wikipedia.org/wiki/Shotgun_debugging
