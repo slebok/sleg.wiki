@@ -1,6 +1,6 @@
 ## English
 * _abstract data type_
-* Short: _ADT_
+* Short: ADT
 * Wikipedia: http://en.wikipedia.org/wiki/Abstract_data_type
 
 ## German
@@ -13,5 +13,5 @@
 
 ## Russian
 * _абстрактный тип данных_
-* Short: _АТД_
+* Short: АТД
 * Wikipedia: http://ru.wikipedia.org/wiki/Абстрактный_тип_данных

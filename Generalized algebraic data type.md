@@ -1,8 +1,8 @@
 ## English
 * _generalized algebraic data type_
-* Short: _GADT_
-* Wikipedia: http://en.wikipedia.org/wiki/Generalized_algebraic_data_type
+* Short: GADT
 * Source: http://www.haskell.org/haskellwiki/Generalised_algebraic_datatype
+* Wikipedia: http://en.wikipedia.org/wiki/Generalized_algebraic_data_type
 
 ## Russian
 * _обобщённый алгебраический тип данных_

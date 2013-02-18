@@ -1,6 +1,6 @@
 ## English
 * _Backus–Naur Form_
-* Short: _BNF_
+* Short: BNF
 * Wikipedia: http://en.wikipedia.org/wiki/Backus–Naur_Form
 
 ## German
@@ -13,5 +13,5 @@
 
 ## Russian
 * _форма Бэкуса — Наура_
-* Short: _БНФ_
+* Short: БНФ
 * Wikipedia: http://ru.wikipedia.org/wiki/Форма_Бэкуса_—_Наура

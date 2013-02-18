@@ -1,7 +1,7 @@
 ## English
 * _nonterminal symbol_
-* Short: _nonterminal_
+* Short: nonterminal
 
 ## Russian
 * _нетерминальный символ_
-* Short: _нетерминал_
+* Short: нетерминал

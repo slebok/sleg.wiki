@@ -1,6 +1,6 @@
 ## English
 * _regular expression_
-* Short: _regex_
+* Short: regex
 * Wikipedia: http://en.wikipedia.org/wiki/Regular_expression
 
 ## German

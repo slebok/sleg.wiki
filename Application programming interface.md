@@ -1,6 +1,6 @@
 ## English
 * _application programming interface_
-* Short: _API_
+* Short: API
 * Wikipedia: http://en.wikipedia.org/wiki/Application_programming_interface
 
 ## German

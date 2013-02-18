@@ -1,6 +1,6 @@
 ## English
 * _Extended Backus–Naur Form_
-* Short: _EBNF_
+* Short: EBNF
 * Wikipedia: http://en.wikipedia.org/wiki/Extended_Backus–Naur_Form
 
 ## German
@@ -9,5 +9,5 @@
 
 ## Russian
 * _расширенная форма Бэкуса — Наура_
-* Short: _РБНФ_
+* Short: РБНФ
 * Wikipedia: http://ru.wikipedia.org/wiki/Расширенная_форма_Бэкуса_—_Наура

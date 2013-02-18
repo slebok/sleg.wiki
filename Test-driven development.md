@@ -1,6 +1,6 @@
 ## English
 * _test-driven development_
-* Short: _TDD_
+* Short: TDD
 * Wikipedia: http://en.wikipedia.org/wiki/Test-driven_development
 
 ## German

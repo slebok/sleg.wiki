@@ -1,6 +1,6 @@
 ## English
 * _domain-specific language_
-* Short: _DSL_
+* Short: DSL
 * Wikipedia: http://en.wikipedia.org/wiki/Domain-specific_language
 
 ## German

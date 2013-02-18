@@ -1,6 +1,6 @@
 ## English
 * _user interface_
-* Short: _UI_
+* Short: UI
 * Wikipedia: http://en.wikipedia.org/wiki/User_interface
 
 ## German

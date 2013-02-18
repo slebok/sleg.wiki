@@ -1,6 +1,6 @@
 ## English
 * _cross-cutting concern_
-* Short: _CCC_
+* Short: CCC
 * Wikipedia: http://en.wikipedia.org/wiki/cross-cutting_concern
 
 ## Russian

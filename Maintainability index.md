@@ -1,6 +1,6 @@
 ## English
 * _maintainability index_
-* Short: _MI_
+* Short: MI
 * Wikipedia: http://en.wikipedia.org/wiki/maintainability_index
 
 ## Russian

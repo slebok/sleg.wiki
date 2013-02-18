@@ -1,6 +1,6 @@
 ## English
 * _component-based software engineering_
-* Short: _CBSE_
+* Short: CBSE
 * Wikipedia: http://en.wikipedia.org/wiki/Component-based_software_engineering
 
 ## German

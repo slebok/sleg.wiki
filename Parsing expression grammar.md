@@ -1,6 +1,6 @@
 ## English
 * _parsing expression grammar_
-* Short: _PEG_
+* Short: PEG
 * Wikipedia: http://en.wikipedia.org/wiki/Parsing_expression_grammar
 
 ## Russian

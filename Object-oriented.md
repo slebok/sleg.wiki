@@ -1,6 +1,6 @@
 ## English
 * _object-oriented_
-* Short: _OO_
+* Short: OO
 * Wikipedia: http://en.wikipedia.org/wiki/Object-oriented_programming
 
 ## German
@@ -13,4 +13,5 @@
 
 ## Russian
 * _объектно-ориентированный_
+* Short: ОО
 * Wikipedia: http://ru.wikipedia.org/wiki/Объектно-ориентированное_программирование

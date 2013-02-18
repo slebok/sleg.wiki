@@ -1,6 +1,6 @@
 ## English
 * _Greibach normal form_
-* Short: _GNF_
+* Short: GNF
 * Wikipedia: http://en.wikipedia.org/wiki/Greibach_normal_form
 
 ## German

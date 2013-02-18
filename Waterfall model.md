@@ -1,7 +1,7 @@
 ## English
 * _waterfall model_
-* Figure: Waterfall_model.png
 * Wikipedia: http://en.wikipedia.org/wiki/Waterfall_model
+* Figure: Waterfall_model.png
 
 ## German
 * _Wasserfallmodell_

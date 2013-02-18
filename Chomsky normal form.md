@@ -1,6 +1,6 @@
 ## English
 * _Chomsky normal form_
-* Short: _CNF_
+* Short: CNF
 * Wikipedia: http://en.wikipedia.org/wiki/Chomsky_normal_form
 
 ## German

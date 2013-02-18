@@ -1,6 +1,6 @@
 ## English
 * _abstract syntax tree_
-* Short: _AST_
+* Short: AST
 * Wikipedia: http://en.wikipedia.org/wiki/Abstract_syntax_tree
 
 ## German
@@ -9,5 +9,5 @@
 
 ## Russian
 * _абстрактное синтаксическое дерево_
-* Short: _АСД_
+* Short: АСД
 * Wikipedia: http://ru.wikipedia.org/wiki/Абстрактное_синтаксическое_дерево

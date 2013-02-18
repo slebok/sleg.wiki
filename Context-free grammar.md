@@ -1,6 +1,6 @@
 ## English
 * _context-free grammar_
-* Short: _CFG_
+* Short: CFG
 * Definition: a [[formal grammar]] in which every [[production rule]] has a form of `n → w`, where `n` is a single [[nonterminal symbol]] and `w` is a sequence of [[terminals|terminal symbol]] and nonterminals.
 * Wikipedia: http://en.wikipedia.org/wiki/Context-free_grammar
 
@@ -14,4 +14,5 @@
 
 ## Russian
 * _контекстно-свободная грамматика_
+* Short: КСГ
 * Wikipedia: http://ru.wikipedia.org/wiki/Контекстно-свободная_грамматика

@@ -1,7 +1,7 @@
 ## English
 * _terminal symbol_
-* Short: _terminal_
+* Short: terminal
 
 ## Russian
 * _терминальный символ_
-* Short: _терминал_
+* Short: терминал
