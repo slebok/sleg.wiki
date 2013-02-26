@@ -85,6 +85,7 @@
 * [[Multi-paradigm programming]]
 * [[Multiple inheritance]]
 * [[Narrow]]
+* [[Nonterminal footprint]]
 * [[Nonterminal symbol]]
 * [[Object-oriented]]
 * [[Parse tree]]
