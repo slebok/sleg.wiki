@@ -75,6 +75,7 @@
 * [[Insert]]
 * [[Intentional programming]]
 * [[Introduce]]
+* [[Kleene closure]]
 * [[Lassoc]]
 * [[Leftmost derivation]]
 * [[Literate programming]]
