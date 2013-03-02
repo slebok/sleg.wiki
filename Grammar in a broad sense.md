@@ -5,4 +5,4 @@
 
 ## Russian
 * _грамматика в широком смысле_
-* Source: http://cyclowiki.org/wiki/Грамматика_в_широком_смысле
+* Cyclowiki: http://cyclowiki.org/wiki/Грамматика_в_широком_смысле
