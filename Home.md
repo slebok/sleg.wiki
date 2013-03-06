@@ -76,6 +76,7 @@
 * [[Insert]]
 * [[Intentional programming]]
 * [[Introduce]]
+* [[Island grammar]]
 * [[Kleene closure]]
 * [[Lassoc]]
 * [[Leftmost derivation]]

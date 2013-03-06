@@ -4,4 +4,4 @@
 
 ## Russian
 * _технологическое пространство_
-* Wiki: http://cyclowiki.org/wiki/Технологическое_пространство
+* Cyclowiki: http://cyclowiki.org/wiki/Технологическое_пространство
