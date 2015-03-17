@@ -7,7 +7,7 @@
 * Wikipedia: http://de.wikipedia.org/wiki/Polymorphie_%28Programmierung%29
 
 ## Dutch
-* _Polymorfisme_
+* _polymorfisme_
 * Wikipedia: http://nl.wikipedia.org/wiki/Polymorfisme_%28informatica%29
 
 ## Russian
