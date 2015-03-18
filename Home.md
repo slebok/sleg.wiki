@@ -23,6 +23,7 @@
 * [[Collection]]
 * [[Component-based software engineering]]
 * [[Concretize]]
+* [[Conditional]]
 * [[Container]]
 * [[Context-free grammar]]
 * [[Continuation]]
